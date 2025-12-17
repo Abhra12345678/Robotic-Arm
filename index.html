@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta-name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robotic Arm Project Slideshow</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000000;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      overflow: hidden;
+    }
+
+    /* Floating Animation Background */
+    .floating-bg {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      animation: float 10s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0);
+      }
+
+      50% {
+        transform: translateY(-50px) rotate(180deg);
+      }
+
+      100% {
+        transform: translateY(0) rotate(360deg);
+      }
+    }
+
+    /* Slideshow container */
+    .slideshow-container {
+      max-width: 900px;
+      margin: auto;
+      padding-top: 80px;
+      text-align: center;
+    }
+
+    .slide {
+      display: none;
+      padding: 20px;
+      animation: fade 1s ease-in-out;
+      position: relative;
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    h1,
+    h2 {
+      margin-bottom: 20px;
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background: #00eaff;
+      padding: 10px 25px;
+      font-size: 18px;
+      color: black;
+      border: none;
+      margin: 20px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #0088aa;
+    }
+
+    /* Signature name on every slide */
+    .signature {
+      position: absolute;
+      bottom: 15px;
+      right: 15px;
+      font-size: 16px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ANIMATED BACKGROUND -->
+  <div class="floating-bg">
+    <div class="circle" style="width:80px;height:80px;top:10%;left:20%;animation-duration:12s;"></div>
+    <div class="circle" style="width:120px;height:120px;top:60%;left:70%;animation-duration:15s;"></div>
+    <div class="circle" style="width:60px;height:60px;top:40%;left:40%;animation-duration:10s;"></div>
+    <div class="circle" style="width:100px;height:100px;top:75%;left:10%;animation-duration:18s;"></div>
+  </div>
+
+  <!-- SLIDESHOW -->
+  <div class="slideshow-container">
+
+    <!-- SLIDE 1 -->
+    <div class="slide" style="display:block;">
+      <h1>Robotic Arm Project</h1>
+      <p>
+        The working robotic arm demonstrates precise and controlled movement through the coordinated
+        action of its motors, joints, and control system. When a command is given, the controller
+        processes the input and drives the motors to rotate each joint to the required position.
+        As a result, the arm can smoothly lift, rotate, and place objects with accuracy, showcasing
+        its ability to perform repetitive tasks efficiently. This demonstration highlights how
+        robotics can improve productivity, consistency, and safety in industrial and educational
+        applications.
+      </p>
+      <div class="signature">— Presented by *Samriddha Adak & Ayush Samanta*</div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+      <h1>Components Used</h1>
+      <p>
+        ✔ **Arduino UNO** – Processes commands <br>
+        ✔ **Servo Motors** – Controls robotic joints <br>
+        ✔ **HC-05 Bluetooth Module** – Enables wireless control <br>
+        ✔ **Power Supply** – Stabilizes motor operations <br>
+        ✔ **Robotic Arm Frame** – Structure for the joints <br>
+        ✔ **Wires & Breadboard** – Circuit connections
+      </p>
+      <div class="signature"></div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+      <h1>How It Works</h1>
+      <p>
+        The robotic arm receives Bluetooth commands through the **HC-05 module**, which are decoded
+        by the Arduino Uno. Based on the command, each servo motor moves to a specific angle.
+        <br><br>
+        • Base rotation <br>
+        • Shoulder lift <br>
+        • Elbow movement <br>
+        • Gripper opening/closing
+      </p>
+      <div class="signature"></div>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide">
+      <h1>Applications</h1>
+      <ol style="text-align:left; font-size:20px; line-height:1.8; max-width:750px; margin:auto;">
+        <li>Used for pick-and-place operations in small-scale industries.</li>
+        <li>Helps students understand robotics, automation, and Arduino programming.</li>
+        <li>Can handle objects remotely where human access is difficult or unsafe.</li>
+        <li>Acts as a prototype model of industrial robotic arms.</li>
+        <li>Useful for laboratory experiments and research purposes.</li>
+        <li>Can be developed for basic medical assistance applications (prototype level).</li>
+        <li>Suitable for working in hazardous environments like chemical labs (small scale).</li>
+        <li>Can be integrated with smart home automation systems.</li>
+        <li>Serves as a base project for future upgrades using AI and IoT.</li>
+        <li>Ideal for school and college exhibitions and live demonstrations.</li>
+      </ol>
+      <div class="signature"></div>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="slide">
+      <h1>Future Scope</h1>
+      <p>
+        ⭐ AI Object Detection <br>
+        ⭐ Gesture Control <br>
+        ⭐ Voice Control <br>
+        ⭐ IoT/WiFi Control <br>
+        ⭐ Higher torque motors <br>
+        ⭐ Full automation
+      </p>
+      <div class="signature"></div>
+    </div>
+
+    <!-- SLIDE 6 -->
+    <div class="slide">
+      <h1>Thank You</h1>
+      <p>
+        This project helped me understand robotics, electronics, and automation deeply.
+        <br><br>
+        <strong>Presented by: SAMRIDDHA ADAK & AYUSH SAMANTA</strong>
+      </p>
+      <div class="signature"></div>
+    </div>
+
+    <button class="btn" onclick="changeSlide(-1)">Previous</button>
+    <button class="btn" onclick="changeSlide(1)">Next</button>
+
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    let slides = document.getElementsByClassName("slide");
+
+    function changeSlide(n) {
+      slides[slideIndex].style.display = "none";
+      slideIndex = (slideIndex + n + slides.length) % slides.length;
+      slides[slideIndex].style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
